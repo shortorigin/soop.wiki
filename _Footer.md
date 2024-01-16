@@ -1,1 +1,1 @@
-[🏠](wiki/Home)
+[🏠 HOME](wiki/Home)
